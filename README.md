@@ -1,7 +1,7 @@
 # splitrisk
 
 [![tests](https://github.com/Decadentry/splitrisk/actions/workflows/tests.yml/badge.svg)](https://github.com/Decadentry/splitrisk/actions/workflows/tests.yml)
-[![DOI](https://zenodo.org/badge/DOI/DOI_PENDING.svg)](https://doi.org/DOI_PENDING)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25695916.svg)](https://doi.org/10.5281/zenodo.25695916)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.10-3.12](https://img.shields.io/badge/python-3.10--3.12-blue.svg)](pyproject.toml)
 
@@ -201,7 +201,10 @@ sample size of new caries prediction studies. Not for treatment decisions on ind
 
 ## How to cite
 
-Please cite the software DOI (see the badge or `CITATION.cff`) and the source paper (doi:10.1186/s12903-026-09819-w).
+Boustani Hezarani H. *splitrisk: checks for caries risk models built on split-mouth trials* (v1.0.0). Decadentry, 2026.
+Software [doi:10.5281/zenodo.25695916](https://doi.org/10.5281/zenodo.25695916) (all versions: 10.5281/zenodo.25695915);
+technical note [doi:10.5281/zenodo.25695932](https://doi.org/10.5281/zenodo.25695932). Please also cite the source paper
+(doi:10.1186/s12903-026-09819-w).
 
 ## References
 
