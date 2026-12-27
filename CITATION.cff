@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below, and cite the source paper (Stangvaltaite-Mouhat et al. 2026)."
+title: "splitrisk: checks for caries risk models built on split-mouth trials"
+abstract: "Python library and open analyses for caries risk models developed on split-mouth trials, where one tooth is sealed and the contralateral tooth is given fluoride varnish, so that the method is both randomised within the mouth and a predictor. Rebuilds a published nomogram from odds ratios and a worked example, gives paired risks and absolute benefit of sealing per tooth profile, decision analysis (net benefit) for choosing a sealant, c-for-benefit and benefit calibration with natural within-child pairs, child-level bootstrap and cluster-robust inference, Riley minimum sample size, the paired 2x2 table implied by reported counts, and synthetic trials calibrated to the published summaries of Stangvaltaite-Mouhat et al. (BMC Oral Health 2026). Research and education use only."
+type: software
+authors:
+  - family-names: "Boustani Hezarani"
+    given-names: "Hossein"
+    orcid: "https://orcid.org/0009-0007-8481-0498"
+    affiliation: "Decadentry"
+version: "1.0.0"
+date-released: "2026-12-27"
+license: MIT
+repository-code: "https://github.com/Decadentry/splitrisk"
+keywords:
+  - split-mouth
+  - dental caries
+  - fissure sealants
+  - fluoride varnish
+  - nomogram
+  - prediction models
+  - treatment benefit
+  - decision curve analysis
+  - sample size
+references:
+  - type: article
+    title: "Development of a nomogram for prediction of occlusal dentin caries in Norwegian children at risk: a 36-month follow-up study"
+    authors:
+      - family-names: "Stangvaltaite-Mouhat"
+        given-names: "Lina"
+      - family-names: "Mdala"
+        given-names: "Ibrahimu"
+      - family-names: "Klepaker"
+        given-names: "Ingrid Volden"
+      - family-names: "Wigen"
+        given-names: "Tove Irene"
+      - family-names: "Uhlen-Strand"
+        given-names: "Marte-Mari"
+      - family-names: "Skudutyte-Rysstad"
+        given-names: "Rasa"
+    journal: "BMC Oral Health"
+    volume: 26
+    year: 2026
+    doi: "10.1186/s12903-026-09819-w"

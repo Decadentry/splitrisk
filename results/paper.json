@@ -1,0 +1,1621 @@
+{
+ "source_doi": "10.1186/s12903-026-09819-w",
+ "rebuild": {
+  "coefs_logodds": {
+   "d3mft5": 0.08617769624105241,
+   "varnish": 0.8458682675776092,
+   "grade12": 0.7975071958841882,
+   "no_toothpaste": 0.36464311358790924
+  },
+  "intercept_from_textbox_odds_ratios": -3.704573431586245,
+  "intercept_from_textbox_points": -3.5493753237191648,
+  "intercept_for_overall_rate_7.7pct": -3.4101457921644833,
+  "logodds_per_point": 0.17235539248210482,
+  "points_per_unit_logodds": 5.801965262582818,
+  "textbox_points": {
+   "d3mft5": 2.5,
+   "grade12": 4.5,
+   "varnish": 4.25,
+   "no_toothpaste": 2.0
+  },
+  "points_implied_by_table2": {
+   "d3mft5": 2.5,
+   "varnish": 4.907698305206397,
+   "grade12": 4.627109047179891,
+   "no_toothpaste": 2.1156466782770904
+  },
+  "total_points_implied_by_table2": 14.15045403066338,
+  "odds_ratios_implied_by_textbox_points": {
+   "d3mft5": 1.09,
+   "grade12": 2.171893279442311,
+   "varnish": 2.0802964717450125,
+   "no_toothpaste": 1.4115816100000005
+  },
+  "textbox_probability_with_table2_and_points_intercept": 0.24778359971048236,
+  "mean_predicted_risk_with_textbox_intercept": 0.05935607186166617,
+  "mean_predicted_risk_with_points_intercept": 0.06837397098369521,
+  "textbox_probability_implied_by_table2_and_7.7pct": 0.2746336651316703,
+  "observed_event_rate": 0.07727272727272727,
+  "note": "Covariate frequencies for the mean-risk checks are synthetic draws matching Table 1 marginals (independence assumed, negative-binomial d3mft). Textbox 1 (approximate points), Table 2 (rounded ORs) and the 7.7% event rate cannot all hold exactly under these assumptions; this is an inconsistency between rounded published summaries, not evidence about the model."
+ },
+ "paired_grid_textbox_intercept": [
+  {
+   "d3mft5": 0,
+   "grade12": 0,
+   "no_toothpaste": 0,
+   "risk_reference": 0.024019574422528885,
+   "risk_treatment": 0.054233076693495474,
+   "risk_difference": 0.03021350227096659,
+   "nnt": 33.097784925150556,
+   "risk_difference_or_ci": [
+    0.005825676051899837,
+    0.072684245876602
+   ]
+  },
+  {
+   "d3mft5": 1,
+   "grade12": 0,
+   "no_toothpaste": 0,
+   "risk_reference": 0.026124860397981817,
+   "risk_treatment": 0.05882692075446736,
+   "risk_difference": 0.03270206035648554,
+   "nnt": 30.57911303138054,
+   "risk_difference_or_ci": [
+    0.006319315209874738,
+    0.07837282444774123
+   ]
+  },
+  {
+   "d3mft5": 2,
+   "grade12": 0,
+   "no_toothpaste": 0,
+   "risk_reference": 0.028409300822181637,
+   "risk_treatment": 0.06378364602823934,
+   "risk_difference": 0.0353743452060577,
+   "nnt": 28.26907449946959,
+   "risk_difference_or_ci": [
+    0.006851888769927848,
+    0.08443192742007477
+   ]
+  },
+  {
+   "d3mft5": 3,
+   "grade12": 0,
+   "no_toothpaste": 0,
+   "risk_reference": 0.03088716444900415,
+   "risk_treatment": 0.06912734669167807,
+   "risk_difference": 0.03824018224267392,
+   "nnt": 26.150502988033764,
+   "risk_difference_or_ci": [
+    0.007425945282047108,
+    0.0908732112044576
+   ]
+  },
+  {
+   "d3mft5": 4,
+   "grade12": 0,
+   "no_toothpaste": 0,
+   "risk_reference": 0.033573679630662594,
+   "risk_treatment": 0.07488292667093488,
+   "risk_difference": 0.041309247040272286,
+   "nnt": 24.207654984006425,
+   "risk_difference_or_ci": [
+    0.008044104370913886,
+    0.09770650462206856
+   ]
+  },
+  {
+   "d3mft5": 5,
+   "grade12": 0,
+   "no_toothpaste": 0,
+   "risk_reference": 0.0364850663837159,
+   "risk_treatment": 0.08107598146160827,
+   "risk_difference": 0.04459091507789237,
+   "nnt": 22.426092809559492,
+   "risk_difference_or_ci": [
+    0.008709039111145803,
+    0.10493937405785037
+   ]
+  },
+  {
+   "d3mft5": 6,
+   "grade12": 0,
+   "no_toothpaste": 0,
+   "risk_reference": 0.03963856295418386,
+   "risk_treatment": 0.08773264883818262,
+   "risk_difference": 0.04809408588399876,
+   "nnt": 20.792577332937874,
+   "risk_difference_or_ci": [
+    0.009423453778813436,
+    0.1125766514894784
+   ]
+  },
+  {
+   "d3mft5": 7,
+   "grade12": 0,
+   "no_toothpaste": 0,
+   "risk_reference": 0.043052445284414015,
+   "risk_treatment": 0.09487942513773708,
+   "risk_difference": 0.05182697985332306,
+   "nnt": 19.29496958592083,
+   "risk_difference_or_ci": [
+    0.010190056349008936,
+    0.1206199301439875
+   ]
+  },
+  {
+   "d3mft5": 8,
+   "grade12": 0,
+   "no_toothpaste": 0,
+   "risk_reference": 0.046746037549862215,
+   "risk_treatment": 0.1025429439980713,
+   "risk_difference": 0.05579690644820909,
+   "nnt": 17.92214055681033,
+   "risk_difference_or_ci": [
+    0.011011525089483692,
+    0.12906703478091847
+   ]
+  },
+  {
+   "d3mft5": 9,
+   "grade12": 0,
+   "no_toothpaste": 0,
+   "risk_reference": 0.05073971168724771,
+   "risk_treatment": 0.11074971479570885,
+   "risk_difference": 0.060010003108461135,
+   "nnt": 16.66388848860107,
+   "risk_difference_or_ci": [
+    0.011890468599148898,
+    0.13791147611000942
+   ]
+  },
+  {
+   "d3mft5": 10,
+   "grade12": 0,
+   "no_toothpaste": 0,
+   "risk_reference": 0.05505487358197255,
+   "risk_treatment": 0.11952581859847719,
+   "risk_difference": 0.06447094501650463,
+   "nnt": 15.510863067758645,
+   "risk_difference_or_ci": [
+    0.012829378664089723,
+    0.14714190155518186
+   ]
+  },
+  {
+   "d3mft5": 0,
+   "grade12": 0,
+   "no_toothpaste": 1,
+   "risk_reference": 0.03422646095692476,
+   "risk_treatment": 0.0762755021686956,
+   "risk_difference": 0.04204904121177083,
+   "nnt": 23.781755093147495,
+   "risk_difference_or_ci": [
+    0.00819364273354356,
+    0.09934367366372203
+   ]
+  },
+  {
+   "d3mft5": 1,
+   "grade12": 0,
+   "no_toothpaste": 1,
+   "risk_reference": 0.037192276044493745,
+   "risk_treatment": 0.08257344755783351,
+   "risk_difference": 0.045381171513339764,
+   "nnt": 22.035570406243274,
+   "risk_difference_or_ci": [
+    0.008869780827533029,
+    0.10666976025206734
+   ]
+  },
+  {
+   "d3mft5": 2,
+   "grade12": 0,
+   "no_toothpaste": 1,
+   "risk_reference": 0.04040433526135906,
+   "risk_treatment": 0.0893411095300104,
+   "risk_difference": 0.04893677426865134,
+   "nnt": 20.43453036994707,
+   "risk_difference_or_ci": [
+    0.009596025975687095,
+    0.11440093023673387
+   ]
+  },
+  {
+   "d3mft5": 3,
+   "grade12": 0,
+   "no_toothpaste": 1,
+   "risk_reference": 0.04388115642884075,
+   "risk_treatment": 0.09660503727821522,
+   "risk_difference": 0.05272388084937447,
+   "nnt": 18.96673734729192,
+   "risk_difference_or_ci": [
+    0.010375082480504796,
+    0.12253795306545079
+   ]
+  },
+  {
+   "d3mft5": 4,
+   "grade12": 0,
+   "no_toothpaste": 1,
+   "risk_reference": 0.04764230655185747,
+   "risk_treatment": 0.1043918604717373,
+   "risk_difference": 0.05674955391987983,
+   "nnt": 17.621283885540674,
+   "risk_difference_or_ci": [
+    0.011209616300539335,
+    0.13107770453841947
+   ]
+  },
+  {
+   "d3mft5": 5,
+   "grade12": 0,
+   "no_toothpaste": 1,
+   "risk_reference": 0.05170839847808081,
+   "risk_treatment": 0.11272801803648289,
+   "risk_difference": 0.06101961955840208,
+   "nnt": 16.388171660803238,
+   "risk_difference_or_ci": [
+    0.012102213481930586,
+    0.14001261919390912
+   ]
+  },
+  {
+   "d3mft5": 6,
+   "grade12": 0,
+   "no_toothpaste": 1,
+   "risk_reference": 0.05610107364073039,
+   "risk_treatment": 0.12163944404991374,
+   "risk_difference": 0.06553837040918335,
+   "nnt": 15.258237178565524,
+   "risk_difference_or_ci": [
+    0.013055331269039794,
+    0.14933014226203606
+   ]
+  },
+  {
+   "d3mft5": 7,
+   "grade12": 0,
+   "no_toothpaste": 1,
+   "risk_reference": 0.06084296824262513,
+   "risk_treatment": 0.13115120959446697,
+   "risk_difference": 0.07030824135184183,
+   "nnt": 14.223083677996215,
+   "risk_difference_or_ci": [
+    0.014071241341986791,
+    0.159012196841671
+   ]
+  },
+  {
+   "d3mft5": 8,
+   "grade12": 0,
+   "no_toothpaste": 1,
+   "risk_reference": 0.0659576600013078,
+   "risk_treatment": 0.14128712054955161,
+   "risk_difference": 0.07532946054824381,
+   "nnt": 13.27501873399933,
+   "risk_difference_or_ci": [
+    0.015151964737488158,
+    0.16903468467466953
+   ]
+  },
+  {
+   "d3mft5": 9,
+   "grade12": 0,
+   "no_toothpaste": 1,
+   "risk_reference": 0.07146959236479887,
+   "risk_treatment": 0.15206927272889753,
+   "risk_difference": 0.08059968036409866,
+   "nnt": 12.406997093321326,
+   "risk_difference_or_ci": [
+    0.01629919817071851,
+    0.1793670413501588
+   ]
+  },
+  {
+   "d3mft5": 10,
+   "grade12": 0,
+   "no_toothpaste": 1,
+   "risk_reference": 0.07740397294220719,
+   "risk_treatment": 0.16351756749345678,
+   "risk_difference": 0.08611359455124959,
+   "nnt": 11.61256831991679,
+   "risk_difference_or_ci": [
+    0.01751423169959751,
+    0.18997186876084204
+   ]
+  },
+  {
+   "d3mft5": 0,
+   "grade12": 1,
+   "no_toothpaste": 0,
+   "risk_reference": 0.051805357205885354,
+   "risk_treatment": 0.1129257697060115,
+   "risk_difference": 0.06112041250012614,
+   "nnt": 16.36114612279386,
+   "risk_difference_or_ci": [
+    0.01212337657910844,
+    0.1402219941186751
+   ]
+  },
+  {
+   "d3mft5": 1,
+   "grade12": 1,
+   "no_toothpaste": 0,
+   "risk_reference": 0.05620578090430453,
+   "risk_treatment": 0.12185068159876564,
+   "risk_difference": 0.0656449006944611,
+   "nnt": 15.233475706733405,
+   "risk_difference_or_ci": [
+    0.013077909248828942,
+    0.14954809851539178
+   ]
+  },
+  {
+   "d3mft5": 2,
+   "grade12": 1,
+   "no_toothpaste": 0,
+   "risk_reference": 0.06095595425482261,
+   "risk_treatment": 0.13137649455596154,
+   "risk_difference": 0.07042054030113892,
+   "nnt": 14.2004022650736,
+   "risk_difference_or_ci": [
+    0.014095283608218802,
+    0.15923825123222363
+   ]
+  },
+  {
+   "d3mft5": 3,
+   "grade12": 1,
+   "no_toothpaste": 0,
+   "risk_reference": 0.06607947576259754,
+   "risk_treatment": 0.14152698039475628,
+   "risk_difference": 0.07544750463215874,
+   "nnt": 13.254248830036985,
+   "risk_difference_or_ci": [
+    0.015177514117321461,
+    0.16926821050706023
+   ]
+  },
+  {
+   "d3mft5": 4,
+   "grade12": 1,
+   "no_toothpaste": 0,
+   "risk_reference": 0.07160080763628078,
+   "risk_treatment": 0.1523241901892143,
+   "risk_difference": 0.08072338255293353,
+   "nnt": 12.38798435316137,
+   "risk_difference_or_ci": [
+    0.016326289123786628,
+    0.1796072590437583
+   ]
+  },
+  {
+   "d3mft5": 5,
+   "grade12": 1,
+   "no_toothpaste": 0,
+   "risk_reference": 0.07754517358839583,
+   "risk_treatment": 0.163787969029184,
+   "risk_difference": 0.08624279544078817,
+   "nnt": 11.59517145622409,
+   "risk_difference_or_ci": [
+    0.017542888330183873,
+    0.190217838518857
+   ]
+  },
+  {
+   "d3mft5": 6,
+   "grade12": 1,
+   "no_toothpaste": 0,
+   "risk_reference": 0.08393842741811276,
+   "risk_treatment": 0.1759354365370506,
+   "risk_difference": 0.09199700911893784,
+   "nnt": 10.869918593844234,
+   "risk_difference_or_ci": [
+    0.018828091849881046,
+    0.2010552860161225
+   ]
+  },
+  {
+   "d3mft5": 7,
+   "grade12": 1,
+   "no_toothpaste": 0,
+   "risk_reference": 0.09080688901411113,
+   "risk_treatment": 0.1887804405950677,
+   "risk_difference": 0.09797355158095658,
+   "nnt": 10.206836272273843,
+   "risk_difference_or_ci": [
+    0.020182081472339394,
+    0.21206769686509394
+   ]
+  },
+  {
+   "d3mft5": 8,
+   "grade12": 1,
+   "no_toothpaste": 0,
+   "risk_reference": 0.09817714452935118,
+   "risk_treatment": 0.2023329941875556,
+   "risk_difference": 0.10415584965820442,
+   "nnt": 9.600996999031532,
+   "risk_difference_or_ci": [
+    0.021604335220014523,
+    0.22319593755555528
+   ]
+  },
+  {
+   "d3mft5": 9,
+   "grade12": 1,
+   "no_toothpaste": 0,
+   "risk_reference": 0.10607580774526609,
+   "risk_treatment": 0.2165987078065468,
+   "risk_difference": 0.11052290006128071,
+   "nnt": 9.047898665756493,
+   "risk_difference_or_ci": [
+    0.023093516826355243,
+    0.2343738302753967
+   ]
+  },
+  {
+   "d3mft5": 10,
+   "grade12": 1,
+   "no_toothpaste": 0,
+   "risk_reference": 0.11452924009353647,
+   "risk_treatment": 0.23157823237908692,
+   "risk_difference": 0.11704899228555045,
+   "nnt": 8.543431092173945,
+   "risk_difference_or_ci": [
+    0.02464736239298869,
+    0.24552852706439598
+   ]
+  },
+  {
+   "d3mft5": 0,
+   "grade12": 1,
+   "no_toothpaste": 1,
+   "risk_reference": 0.0729371587293892,
+   "risk_treatment": 0.15491575670770166,
+   "risk_difference": 0.08197859797831246,
+   "nnt": 12.19830571223664,
+   "risk_difference_or_ci": [
+    0.0166016137668491,
+    0.18203879046118393
+   ]
+  },
+  {
+   "d3mft5": 1,
+   "grade12": 1,
+   "no_toothpaste": 1,
+   "risk_reference": 0.07898303120547764,
+   "risk_treatment": 0.1665362566911824,
+   "risk_difference": 0.08755322548570477,
+   "nnt": 11.42162375460713,
+   "risk_difference_or_ci": [
+    0.017834031529563296,
+    0.19270607648169227
+   ]
+  },
+  {
+   "d3mft5": 2,
+   "grade12": 1,
+   "no_toothpaste": 1,
+   "risk_reference": 0.08548384443027261,
+   "risk_treatment": 0.17884395947454404,
+   "risk_difference": 0.09336011504427143,
+   "nnt": 10.711212165128538,
+   "risk_difference_or_ci": [
+    0.019135152591111357,
+    0.2035888712134472
+   ]
+  },
+  {
+   "d3mft5": 3,
+   "grade12": 1,
+   "no_toothpaste": 1,
+   "risk_reference": 0.09246599901227817,
+   "risk_treatment": 0.1918518763985565,
+   "risk_difference": 0.09938587738627833,
+   "nnt": 10.061791738411163,
+   "risk_difference_or_ci": [
+    0.020505005553911215,
+    0.21463359092023862
+   ]
+  },
+  {
+   "d3mft5": 4,
+   "grade12": 1,
+   "no_toothpaste": 1,
+   "risk_reference": 0.09995611018071152,
+   "risk_treatment": 0.20556905251354882,
+   "risk_difference": 0.1056129423328373,
+   "nnt": 9.468536506146357,
+   "risk_difference_or_ci": [
+    0.02194289007017873,
+    0.2257794497270613
+   ]
+  },
+  {
+   "d3mft5": 5,
+   "grade12": 1,
+   "no_toothpaste": 1,
+   "risk_reference": 0.1079807597918916,
+   "risk_treatment": 0.21999999999999995,
+   "risk_difference": 0.11201924020810834,
+   "nnt": 8.927037874406299,
+   "risk_difference_or_ci": [
+    0.023447265442289214,
+    0.2369586865748904
+   ]
+  },
+  {
+   "d3mft5": 6,
+   "grade12": 1,
+   "no_toothpaste": 1,
+   "risk_reference": 0.116566206494264,
+   "risk_treatment": 0.23514414591096286,
+   "risk_difference": 0.11857793941669886,
+   "nnt": 8.43327186253309,
+   "risk_difference_or_ci": [
+    0.025015637021783443,
+    0.24809698529187343
+   ]
+  },
+  {
+   "d3mft5": 7,
+   "grade12": 1,
+   "no_toothpaste": 1,
+   "risk_reference": 0.1257380523787487,
+   "risk_treatment": 0.250995311998863,
+   "risk_difference": 0.1252572596201143,
+   "nnt": 7.983569200163278,
+   "risk_difference_or_ci": [
+    0.026644443531592427,
+    0.25911409940497176
+   ]
+  },
+  {
+   "d3mft5": 8,
+   "grade12": 1,
+   "no_toothpaste": 1,
+   "risk_reference": 0.13552086542209893,
+   "risk_treatment": 0.26754124620795305,
+   "risk_difference": 0.13202038078585412,
+   "nnt": 7.574588060172822,
+   "risk_difference_or_ci": [
+    0.028328949186763847,
+    0.26992468663937674
+   ]
+  },
+  {
+   "d3mft5": 9,
+   "grade12": 1,
+   "no_toothpaste": 1,
+   "risk_reference": 0.145937758292942,
+   "risk_treatment": 0.28476322659998077,
+   "risk_difference": 0.13882546830703876,
+   "nnt": 7.203289224915928,
+   "risk_difference_or_ci": [
+    0.03006314524333145,
+    0.2804393502593636
+   ]
+  },
+  {
+   "d3mft5": 10,
+   "grade12": 1,
+   "no_toothpaste": 1,
+   "risk_reference": 0.15700992564722405,
+   "risk_treatment": 0.30263575882880295,
+   "risk_difference": 0.1456258331815789,
+   "nnt": 6.866913501213163,
+   "risk_difference_or_ci": [
+    0.031839666313731446,
+    0.29056587582665205
+   ]
+  }
+ ],
+ "paired_grid_rate_intercept": [
+  {
+   "d3mft5": 0,
+   "grade12": 0,
+   "no_toothpaste": 0,
+   "risk_reference": 0.03197988386860909,
+   "risk_treatment": 0.07147314460450462,
+   "risk_difference": 0.03949326073589553,
+   "nnt": 25.320775782160155,
+   "risk_difference_or_ci": [
+    0.007677908071966007,
+    0.09367127431364738
+   ]
+  },
+  {
+   "d3mft5": 1,
+   "grade12": 0,
+   "no_toothpaste": 0,
+   "risk_reference": 0.034758033208886985,
+   "risk_treatment": 0.07740779554808487,
+   "risk_difference": 0.042649762339197886,
+   "nnt": 23.446789504872232,
+   "risk_difference_or_ci": [
+    0.008315222885783374,
+    0.10067022463934144
+   ]
+  },
+  {
+   "d3mft5": 2,
+   "grade12": 0,
+   "no_toothpaste": 0,
+   "risk_reference": 0.03776810913046139,
+   "risk_treatment": 0.08379075198157364,
+   "risk_difference": 0.046022642851112246,
+   "nnt": 21.728434919200488,
+   "risk_difference_or_ci": [
+    0.009000437390397131,
+    0.1080711241283529
+   ]
+  },
+  {
+   "d3mft5": 3,
+   "grade12": 0,
+   "no_toothpaste": 0,
+   "risk_reference": 0.04102778020100184,
+   "risk_treatment": 0.0906483254380262,
+   "risk_difference": 0.04962054523702436,
+   "nnt": 20.152942601159694,
+   "risk_difference_or_ci": [
+    0.009736261068421341,
+    0.11587751868753238
+   ]
+  },
+  {
+   "d3mft5": 4,
+   "grade12": 0,
+   "no_toothpaste": 0,
+   "risk_reference": 0.04455575827195565,
+   "risk_treatment": 0.09800709858435455,
+   "risk_difference": 0.0534513403123989,
+   "nnt": 18.708604763799233,
+   "risk_difference_or_ci": [
+    0.010525393942140887,
+    0.12408949743380851
+   ]
+  },
+  {
+   "d3mft5": 5,
+   "grade12": 0,
+   "no_toothpaste": 0,
+   "risk_reference": 0.048371804697078156,
+   "risk_treatment": 0.10589368748079127,
+   "risk_difference": 0.05752188278371311,
+   "nnt": 17.384688254382773,
+   "risk_difference_or_ci": [
+    0.011370490515228315,
+    0.13270315506206062
+   ]
+  },
+  {
+   "d3mft5": 6,
+   "grade12": 0,
+   "no_toothpaste": 0,
+   "risk_reference": 0.05249672460194384,
+   "risk_treatment": 0.11433446254798188,
+   "risk_difference": 0.06183773794603804,
+   "nnt": 16.17135479426233,
+   "risk_difference_or_ci": [
+    0.012274116893431233,
+    0.1417100430973679
+   ]
+  },
+  {
+   "d3mft5": 7,
+   "grade12": 0,
+   "no_toothpaste": 0,
+   "risk_reference": 0.05695234676639212,
+   "risk_treatment": 0.12335522636153257,
+   "risk_difference": 0.06640287959514045,
+   "nnt": 15.059587868734278,
+   "risk_difference_or_ci": [
+    0.013238700475986992,
+    0.1510966234040601
+   ]
+  },
+  {
+   "d3mft5": 8,
+   "grade12": 0,
+   "no_toothpaste": 0,
+   "risk_reference": 0.06176148643207954,
+   "risk_treatment": 0.1329808473071515,
+   "risk_difference": 0.07121936087507197,
+   "nnt": 14.041125723581404,
+   "risk_difference_or_ci": [
+    0.014266471682137405,
+    0.16084374012120597
+   ]
+  },
+  {
+   "d3mft5": 9,
+   "grade12": 0,
+   "no_toothpaste": 0,
+   "risk_reference": 0.06694788811346286,
+   "risk_treatment": 0.14323484931843022,
+   "risk_difference": 0.07628696120496736,
+   "nnt": 13.108399970385578,
+   "risk_difference_or_ci": [
+    0.015359397294757618,
+    0.17092612887966774
+   ]
+  },
+  {
+   "d3mft5": 10,
+   "grade12": 0,
+   "no_toothpaste": 0,
+   "risk_reference": 0.0725361452871764,
+   "risk_treatment": 0.15413895940093855,
+   "risk_difference": 0.08160281411376215,
+   "nnt": 12.254479344375357,
+   "risk_difference_or_ci": [
+    0.016519105175261783,
+    0.1813119845439155
+   ]
+  },
+  {
+   "d3mft5": 0,
+   "grade12": 0,
+   "no_toothpaste": 1,
+   "risk_reference": 0.04541203328844427,
+   "risk_treatment": 0.09978332393652013,
+   "risk_difference": 0.05437129064807586,
+   "nnt": 18.39205926658261,
+   "risk_difference_or_ci": [
+    0.010715788692064382,
+    0.12604630161531527
+   ]
+  },
+  {
+   "d3mft5": 1,
+   "grade12": 0,
+   "no_toothpaste": 1,
+   "risk_reference": 0.04929763276777799,
+   "risk_treatment": 0.10779576332939163,
+   "risk_difference": 0.05849813056161364,
+   "nnt": 17.09456337150367,
+   "risk_difference_or_ci": [
+    0.011574198891188062,
+    0.13475183884252023
+   ]
+  },
+  {
+   "d3mft5": 2,
+   "grade12": 0,
+   "no_toothpaste": 1,
+   "risk_reference": 0.05349706463867398,
+   "risk_treatment": 0.11636841998961743,
+   "risk_difference": 0.06287135535094346,
+   "nnt": 15.905494551820471,
+   "risk_difference_or_ci": [
+    0.012491714661752966,
+    0.14384794735021758
+   ]
+  },
+  {
+   "d3mft5": 3,
+   "grade12": 0,
+   "no_toothpaste": 1,
+   "risk_reference": 0.058032389830264874,
+   "risk_treatment": 0.12552691460400545,
+   "risk_difference": 0.06749452477374057,
+   "nnt": 14.816016608047297,
+   "risk_difference_or_ci": [
+    0.013470723323413272,
+    0.15331983556669124
+   ]
+  },
+  {
+   "d3mft5": 4,
+   "grade12": 0,
+   "no_toothpaste": 1,
+   "risk_reference": 0.06292664439474835,
+   "risk_treatment": 0.13529584264660993,
+   "risk_difference": 0.07236919825186158,
+   "nnt": 13.818033419684548,
+   "risk_difference_or_ci": [
+    0.014513400556053963,
+    0.1631469766263615
+   ]
+  },
+  {
+   "d3mft5": 5,
+   "grade12": 0,
+   "no_toothpaste": 1,
+   "risk_reference": 0.06820377725488301,
+   "risk_treatment": 0.1456983541411868,
+   "risk_difference": 0.07749457688630378,
+   "nnt": 12.904128781387511,
+   "risk_difference_or_ci": [
+    0.01562164176198974,
+    0.17330262915637967
+   ]
+  },
+  {
+   "d3mft5": 6,
+   "grade12": 0,
+   "no_toothpaste": 1,
+   "risk_reference": 0.07388856408284739,
+   "risk_treatment": 0.1567556918465067,
+   "risk_difference": 0.08286712776365932,
+   "nnt": 12.067511291715624,
+   "risk_difference_or_ci": [
+    0.01679698477369318,
+    0.18375342179199244
+   ]
+  },
+  {
+   "d3mft5": 7,
+   "grade12": 0,
+   "no_toothpaste": 1,
+   "risk_reference": 0.0800064940039706,
+   "risk_treatment": 0.16848669179811548,
+   "risk_difference": 0.08848019779414489,
+   "nnt": 11.301963884919958,
+   "risk_difference_or_ci": [
+    0.0180405239622375,
+    0.19445902487907718
+   ]
+  },
+  {
+   "d3mft5": 8,
+   "grade12": 0,
+   "no_toothpaste": 1,
+   "risk_reference": 0.08658362575420085,
+   "risk_treatment": 0.18090725225895993,
+   "risk_difference": 0.09432362650475908,
+   "nnt": 10.601797630729829,
+   "risk_difference_or_ci": [
+    0.019352816129111106,
+    0.20537193375645174
+   ]
+  },
+  {
+   "d3mft5": 9,
+   "grade12": 0,
+   "no_toothpaste": 1,
+   "risk_reference": 0.09364640995790714,
+   "risk_treatment": 0.19402977947869507,
+   "risk_difference": 0.10038336952078793,
+   "nnt": 9.961809458815932,
+   "risk_difference_or_ci": [
+    0.020733778973542435,
+    0.216437387925152
+   ]
+  },
+  {
+   "d3mft5": 10,
+   "grade12": 0,
+   "no_toothpaste": 1,
+   "risk_reference": 0.10122147436249634,
+   "risk_treatment": 0.20786262116263324,
+   "risk_difference": 0.1066411468001369,
+   "nnt": 9.377243493772296,
+   "risk_difference_or_ci": [
+    0.022182583422788754,
+    0.22759344910576812
+   ]
+  },
+  {
+   "d3mft5": 0,
+   "grade12": 1,
+   "no_toothpaste": 0,
+   "risk_reference": 0.06832943785372159,
+   "risk_treatment": 0.14594443005102445,
+   "risk_difference": 0.07761499219730286,
+   "nnt": 12.884108748705772,
+   "risk_difference_or_ci": [
+    0.015647829594129567,
+    0.17353904605167797
+   ]
+  },
+  {
+   "d3mft5": 1,
+   "grade12": 1,
+   "no_toothpaste": 0,
+   "risk_reference": 0.0740238664342475,
+   "risk_treatment": 0.1570170105257618,
+   "risk_difference": 0.0829931440915143,
+   "nnt": 12.049188049766219,
+   "risk_difference_or_ci": [
+    0.016824725597978638,
+    0.1839961589113563
+   ]
+  },
+  {
+   "d3mft5": 2,
+   "grade12": 1,
+   "no_toothpaste": 0,
+   "risk_reference": 0.08015202973044179,
+   "risk_treatment": 0.16876365269227697,
+   "risk_difference": 0.08861162296183518,
+   "nnt": 11.28520127016179,
+   "risk_difference_or_ci": [
+    0.018069836938258158,
+    0.19470707413122912
+   ]
+  },
+  {
+   "d3mft5": 3,
+   "grade12": 1,
+   "no_toothpaste": 0,
+   "risk_reference": 0.08673999758828521,
+   "risk_treatment": 0.18120018103675803,
+   "risk_difference": 0.09446018344847282,
+   "nnt": 10.586471076943134,
+   "risk_difference_or_ci": [
+    0.01938370692860751,
+    0.2056241210523574
+   ]
+  },
+  {
+   "d3mft5": 4,
+   "grade12": 1,
+   "no_toothpaste": 0,
+   "risk_reference": 0.09381422724518146,
+   "risk_treatment": 0.1943389151356109,
+   "risk_difference": 0.10052468789042945,
+   "nnt": 9.947805071426696,
+   "risk_difference_or_ci": [
+    0.02076623737486448,
+    0.2166923731042259
+   ]
+  },
+  {
+   "d3mft5": 5,
+   "grade12": 1,
+   "no_toothpaste": 0,
+   "risk_reference": 0.10140134768056332,
+   "risk_treatment": 0.20818810299067453,
+   "risk_difference": 0.10678675531011121,
+   "nnt": 9.364457203479747,
+   "risk_difference_or_ci": [
+    0.02221658078418949,
+    0.22784972975583673
+   ]
+  },
+  {
+   "d3mft5": 6,
+   "grade12": 1,
+   "no_toothpaste": 0,
+   "risk_reference": 0.10952790403481584,
+   "risk_treatment": 0.22275135586046801,
+   "risk_difference": 0.11322345182565217,
+   "nnt": 8.832092502707443,
+   "risk_difference_or_ci": [
+    0.023733028355105615,
+    0.23902717810035579
+   ]
+  },
+  {
+   "d3mft5": 7,
+   "grade12": 1,
+   "no_toothpaste": 0,
+   "risk_reference": 0.11822005981497288,
+   "risk_treatment": 0.2380271005439177,
+   "risk_difference": 0.11980704072894482,
+   "nnt": 8.346754864452675,
+   "risk_difference_or_ci": [
+    0.0253128962897142,
+    0.2501492501540544
+   ]
+  },
+  {
+   "d3mft5": 8,
+   "grade12": 1,
+   "no_toothpaste": 0,
+   "risk_reference": 0.12750325537538307,
+   "risk_treatment": 0.25400806725417546,
+   "risk_difference": 0.1265048118787924,
+   "nnt": 7.904837651220149,
+   "risk_difference_or_ci": [
+    0.026952413689603605,
+    0.2611346863528573
+   ]
+  },
+  {
+   "d3mft5": 9,
+   "grade12": 1,
+   "no_toothpaste": 0,
+   "risk_reference": 0.13740182219299707,
+   "risk_treatment": 0.2706808329375028,
+   "risk_difference": 0.1332790107445057,
+   "nnt": 7.503056891058324,
+   "risk_difference_or_ci": [
+    0.02864661605147631,
+    0.2718973088260491
+   ]
+  },
+  {
+   "d3mft5": 10,
+   "grade12": 1,
+   "no_toothpaste": 0,
+   "risk_reference": 0.14793855377287773,
+   "risk_treatment": 0.28802544093844135,
+   "risk_difference": 0.1400868871655636,
+   "nnt": 7.138426873731131,
+   "risk_difference_or_ci": [
+    0.03038924912853691,
+    0.28234710005956054
+   ]
+  },
+  {
+   "d3mft5": 0,
+   "grade12": 1,
+   "no_toothpaste": 1,
+   "risk_reference": 0.09552251074622613,
+   "risk_treatment": 0.19747877150171753,
+   "risk_difference": 0.1019562607554914,
+   "nnt": 9.80812745181163,
+   "risk_difference_or_ci": [
+    0.02109571134336681,
+    0.21926748347153213
+   ]
+  },
+  {
+   "d3mft5": 1,
+   "grade12": 1,
+   "no_toothpaste": 1,
+   "risk_reference": 0.10323204811509787,
+   "risk_treatment": 0.21149297733577627,
+   "risk_difference": 0.1082609292206784,
+   "nnt": 9.236942701291676,
+   "risk_difference_or_ci": [
+    0.02256152985537005,
+    0.23043586669463403
+   ]
+  },
+  {
+   "d3mft5": 2,
+   "grade12": 1,
+   "no_toothpaste": 1,
+   "risk_reference": 0.1114871185229351,
+   "risk_treatment": 0.22622136460170428,
+   "risk_difference": 0.11473424607876918,
+   "nnt": 8.715793533113592,
+   "risk_difference_or_ci": [
+    0.02409292260216904,
+    0.24160743938167034
+   ]
+  },
+  {
+   "d3mft5": 3,
+   "grade12": 1,
+   "no_toothpaste": 1,
+   "risk_reference": 0.12031375019053049,
+   "risk_treatment": 0.24166108635057543,
+   "risk_difference": 0.12134733616004494,
+   "nnt": 8.240807187403773,
+   "risk_difference_or_ci": [
+    0.025686964178571817,
+    0.25270532736048207
+   ]
+  },
+  {
+   "d3mft5": 4,
+   "grade12": 1,
+   "no_toothpaste": 1,
+   "risk_reference": 0.1297371628930712,
+   "risk_treatment": 0.25780348774002726,
+   "risk_difference": 0.12806632484695607,
+   "nnt": 7.808453949116104,
+   "risk_difference_or_ci": [
+    0.027339616785304666,
+    0.2636470482372264
+   ]
+  },
+  {
+   "d3mft5": 5,
+   "grade12": 1,
+   "no_toothpaste": 1,
+   "risk_reference": 0.13978137207598806,
+   "risk_treatment": 0.2746336651316703,
+   "risk_difference": 0.13485229305568225,
+   "nnt": 7.415520918039467,
+   "risk_difference_or_ci": [
+    0.029045625671832026,
+    0.2743454328734706
+   ]
+  },
+  {
+   "d3mft5": 6,
+   "grade12": 1,
+   "no_toothpaste": 1,
+   "risk_reference": 0.1504687500130031,
+   "risk_treatment": 0.2921301064293606,
+   "risk_difference": 0.1416613564163575,
+   "nnt": 7.059088133117233,
+   "risk_difference_or_ci": [
+    0.030798426149366148,
+    0.2847097500197917
+   ]
+  },
+  {
+   "d3mft5": 7,
+   "grade12": 1,
+   "no_toothpaste": 1,
+   "risk_reference": 0.1618195468691174,
+   "risk_treatment": 0.3102644336265128,
+   "risk_difference": 0.1484448867573954,
+   "nnt": 6.736506873654109,
+   "risk_difference_or_ci": [
+    0.03259006777990328,
+    0.29464701897702483
+   ]
+  },
+  {
+   "d3mft5": 8,
+   "grade12": 1,
+   "no_toothpaste": 1,
+   "risk_reference": 0.17385137650023239,
+   "risk_treatment": 0.3290012673830679,
+   "risk_difference": 0.1551498908828355,
+   "nnt": 6.44537997616234,
+   "risk_difference_or_ci": [
+    0.03441116188225127,
+    0.304063486218383
+   ]
+  },
+  {
+   "d3mft5": 9,
+   "grade12": 1,
+   "no_toothpaste": 1,
+   "risk_reference": 0.18657867404746672,
+   "risk_treatment": 0.34829823109632657,
+   "risk_difference": 0.16171955704885985,
+   "nnt": 6.183544020577999,
+   "risk_difference_or_ci": [
+    0.036250858816760684,
+    0.31286623332500574
+   ]
+  },
+  {
+   "d3mft5": 10,
+   "grade12": 1,
+   "no_toothpaste": 1,
+   "risk_reference": 0.2000121348101731,
+   "risk_treatment": 0.3681061083204569,
+   "risk_difference": 0.16809397351028382,
+   "nnt": 5.949053253469679,
+   "risk_difference_or_ci": [
+    0.03809686153349223,
+    0.3209648758891499
+   ]
+  }
+ ],
+ "decision_textbox_intercept": {
+  "mean_benefit": 0.04435539778282727,
+  "benefit_quantiles": {
+   "0.05": 0.03021350227096659,
+   "0.25": 0.03021350227096659,
+   "0.5": 0.03537434520605767,
+   "0.75": 0.05182697985332306,
+   "0.95": 0.08072338255293353
+  },
+  "share_benefit_above": {
+   "0.0": 1.0,
+   "0.01": 1.0,
+   "0.02": 1.0,
+   "0.03": 1.0,
+   "0.04": 0.40275,
+   "0.05": 0.26079,
+   "0.06": 0.22178,
+   "0.08": 0.05905,
+   "0.1": 0.01815
+  },
+  "net_benefit": [
+   {
+    "threshold": 0.0,
+    "all_varnish": 0.0,
+    "all_sealant": 0.04435539778282727,
+    "model_guided": 0.04435539778282727,
+    "share_sealed": 1.0
+   },
+   {
+    "threshold": 0.01,
+    "all_varnish": 0.0,
+    "all_sealant": 0.03435539778282728,
+    "model_guided": 0.03435539778282728,
+    "share_sealed": 1.0
+   },
+   {
+    "threshold": 0.02,
+    "all_varnish": 0.0,
+    "all_sealant": 0.024355397782827276,
+    "model_guided": 0.024355397782827276,
+    "share_sealed": 1.0
+   },
+   {
+    "threshold": 0.03,
+    "all_varnish": 0.0,
+    "all_sealant": 0.01435539778282728,
+    "model_guided": 0.01435539778282728,
+    "share_sealed": 1.0
+   },
+   {
+    "threshold": 0.04,
+    "all_varnish": 0.0,
+    "all_sealant": 0.0043553977828272765,
+    "model_guided": 0.008714229481074181,
+    "share_sealed": 0.40275
+   },
+   {
+    "threshold": 0.05,
+    "all_varnish": 0.0,
+    "all_sealant": -0.0056446022171727245,
+    "model_guided": 0.005536470010077883,
+    "share_sealed": 0.26079
+   },
+   {
+    "threshold": 0.06,
+    "all_varnish": 0.0,
+    "all_sealant": -0.015644602217172718,
+    "model_guided": 0.003176438623697604,
+    "share_sealed": 0.22178
+   },
+   {
+    "threshold": 0.08,
+    "all_varnish": 0.0,
+    "all_sealant": -0.03564460221717272,
+    "model_guided": 0.0010574491082016965,
+    "share_sealed": 0.05905
+   },
+   {
+    "threshold": 0.1,
+    "all_varnish": 0.0,
+    "all_sealant": -0.05564460221717274,
+    "model_guided": 0.0003878528069825628,
+    "share_sealed": 0.01815
+   }
+  ]
+ },
+ "decision_rate_intercept": {
+  "mean_benefit": 0.05676281995381546,
+  "benefit_quantiles": {
+   "0.05": 0.03949326073589553,
+   "0.25": 0.03949326073589553,
+   "0.5": 0.046022642851112204,
+   "0.75": 0.06640287959514045,
+   "0.95": 0.10052468789042945
+  },
+  "share_benefit_above": {
+   "0.0": 1.0,
+   "0.01": 1.0,
+   "0.02": 1.0,
+   "0.03": 1.0,
+   "0.04": 0.73157,
+   "0.05": 0.40275,
+   "0.06": 0.29269,
+   "0.08": 0.15124,
+   "0.1": 0.05905
+  },
+  "net_benefit": [
+   {
+    "threshold": 0.0,
+    "all_varnish": 0.0,
+    "all_sealant": 0.05676281995381546,
+    "model_guided": 0.05676281995381546,
+    "share_sealed": 1.0
+   },
+   {
+    "threshold": 0.01,
+    "all_varnish": 0.0,
+    "all_sealant": 0.04676281995381546,
+    "model_guided": 0.04676281995381546,
+    "share_sealed": 1.0
+   },
+   {
+    "threshold": 0.02,
+    "all_varnish": 0.0,
+    "all_sealant": 0.03676281995381546,
+    "model_guided": 0.03676281995381546,
+    "share_sealed": 1.0
+   },
+   {
+    "threshold": 0.03,
+    "all_varnish": 0.0,
+    "all_sealant": 0.02676281995381546,
+    "model_guided": 0.02676281995381546,
+    "share_sealed": 1.0
+   },
+   {
+    "threshold": 0.04,
+    "all_varnish": 0.0,
+    "all_sealant": 0.01676281995381546,
+    "model_guided": 0.016898843974479022,
+    "share_sealed": 0.73157
+   },
+   {
+    "threshold": 0.05,
+    "all_varnish": 0.0,
+    "all_sealant": 0.006762819953815458,
+    "model_guided": 0.011158458852867762,
+    "share_sealed": 0.40275
+   },
+   {
+    "threshold": 0.06,
+    "all_varnish": 0.0,
+    "all_sealant": -0.003237180046184537,
+    "model_guided": 0.007649463156956249,
+    "share_sealed": 0.29269
+   },
+   {
+    "threshold": 0.08,
+    "all_varnish": 0.0,
+    "all_sealant": -0.02323718004618454,
+    "model_guided": 0.002996341448013121,
+    "share_sealed": 0.15124
+   },
+   {
+    "threshold": 0.1,
+    "all_varnish": 0.0,
+    "all_sealant": -0.04323718004618455,
+    "model_guided": 0.0011288316905778127,
+    "share_sealed": 0.05905
+   }
+  ]
+ },
+ "paired_trial_effect": {
+  "marginal_or_table1": 2.114864864864865,
+  "identified_from_children_with_event": {
+   "both": 5.0,
+   "ref_only": 12.0,
+   "trt_only": 29.0,
+   "conditional_or": 2.4166666666666665,
+   "mcnemar_exact_p": 0.011507789735333063,
+   "icc_outcome": 0.1302469533819073,
+   "neither": 284
+  },
+  "identification_note": "46 children with >=1 affected tooth (all patient-level rows of Table 1) -> 51 - 46 = 5 children with both teeth affected; assumes patient-level caries means at least one affected tooth.",
+  "conditional_or_range_all_compatible": [
+   2.0,
+   18.0
+  ],
+  "conditional_or_unbounded_possible": true,
+  "mcnemar_p_range": [
+   1.52587890625e-05,
+   0.024092907698449295
+  ],
+  "table": [
+   {
+    "both": 0,
+    "ref_only": 17,
+    "trt_only": 34,
+    "conditional_or": 2.0,
+    "mcnemar_exact_p": 0.024092907698449295
+   },
+   {
+    "both": 1,
+    "ref_only": 16,
+    "trt_only": 33,
+    "conditional_or": 2.0625,
+    "mcnemar_exact_p": 0.021294114141387155
+   },
+   {
+    "both": 2,
+    "ref_only": 15,
+    "trt_only": 32,
+    "conditional_or": 2.1333333333333333,
+    "mcnemar_exact_p": 0.018623836615006432
+   },
+   {
+    "both": 3,
+    "ref_only": 14,
+    "trt_only": 31,
+    "conditional_or": 2.2142857142857144,
+    "mcnemar_exact_p": 0.016094360031274842
+   },
+   {
+    "both": 4,
+    "ref_only": 13,
+    "trt_only": 30,
+    "conditional_or": 2.3076923076923075,
+    "mcnemar_exact_p": 0.0137181850586785
+   },
+   {
+    "both": 5,
+    "ref_only": 12,
+    "trt_only": 29,
+    "conditional_or": 2.4166666666666665,
+    "mcnemar_exact_p": 0.011507789735333063
+   },
+   {
+    "both": 6,
+    "ref_only": 11,
+    "trt_only": 28,
+    "conditional_or": 2.5454545454545454,
+    "mcnemar_exact_p": 0.009475304279476404
+   },
+   {
+    "both": 7,
+    "ref_only": 10,
+    "trt_only": 27,
+    "conditional_or": 2.7,
+    "mcnemar_exact_p": 0.007632078602910042
+   },
+   {
+    "both": 8,
+    "ref_only": 9,
+    "trt_only": 26,
+    "conditional_or": 2.888888888888889,
+    "mcnemar_exact_p": 0.005988120567053557
+   },
+   {
+    "both": 9,
+    "ref_only": 8,
+    "trt_only": 25,
+    "conditional_or": 3.125,
+    "mcnemar_exact_p": 0.004551384132355452
+   },
+   {
+    "both": 10,
+    "ref_only": 7,
+    "trt_only": 24,
+    "conditional_or": 3.4285714285714284,
+    "mcnemar_exact_p": 0.003326892852783203
+   },
+   {
+    "both": 11,
+    "ref_only": 6,
+    "trt_only": 23,
+    "conditional_or": 3.8333333333333335,
+    "mcnemar_exact_p": 0.002315700054168701
+   },
+   {
+    "both": 12,
+    "ref_only": 5,
+    "trt_only": 22,
+    "conditional_or": 4.4,
+    "mcnemar_exact_p": 0.0015137195587158203
+   },
+   {
+    "both": 13,
+    "ref_only": 4,
+    "trt_only": 21,
+    "conditional_or": 5.25,
+    "mcnemar_exact_p": 0.0009105205535888672
+   },
+   {
+    "both": 14,
+    "ref_only": 3,
+    "trt_only": 20,
+    "conditional_or": 6.666666666666667,
+    "mcnemar_exact_p": 0.00048828125
+   },
+   {
+    "both": 15,
+    "ref_only": 2,
+    "trt_only": 19,
+    "conditional_or": 9.5,
+    "mcnemar_exact_p": 0.00022125244140625
+   },
+   {
+    "both": 16,
+    "ref_only": 1,
+    "trt_only": 18,
+    "conditional_or": 18.0,
+    "mcnemar_exact_p": 7.62939453125e-05
+   },
+   {
+    "both": 17,
+    "ref_only": 0,
+    "trt_only": 17,
+    "conditional_or": Infinity,
+    "mcnemar_exact_p": 1.52587890625e-05
+   }
+  ]
+ },
+ "sample_size": {
+  "cstat": 0.69,
+  "prevalence": 0.07727272727272727,
+  "r2cs_from_cstat": 0.03310846898626141,
+  "icc_identified": 0.1302469533819073,
+  "design_effect_identified": 1.1302469533819073,
+  "effective_n_identified": 583.9431798733527,
+  "min_n_clustered_parameters_15": 4525,
+  "min_n_clustered_parameters_4": 1208,
+  "parameters_15": {
+   "prevalence": 0.07727272727272727,
+   "parameters": 15,
+   "r2cs": 0.03310846898626141,
+   "max_r2cs": 0.41964466916877396,
+   "sizes": {
+    "criterion1_shrinkage": 4003,
+    "criterion2_optimism": 696,
+    "criterion3_intercept": 110
+   },
+   "min_n": 4003,
+   "min_events": 310,
+   "events_per_parameter": 20.62151515151515
+  },
+  "parameters_4": {
+   "prevalence": 0.07727272727272727,
+   "parameters": 4,
+   "r2cs": 0.03310846898626141,
+   "max_r2cs": 0.41964466916877396,
+   "sizes": {
+    "criterion1_shrinkage": 1068,
+    "criterion2_optimism": 186,
+    "criterion3_intercept": 110
+   },
+   "min_n": 1068,
+   "min_events": 83,
+   "events_per_parameter": 20.631818181818183
+  },
+  "events_per_candidate_parameter": 3.4,
+  "expected_shrinkage_at_n660": {
+   "15": 0.5997638981114949,
+   "4": 0.8478490667921691
+  },
+  "design_effect_two_teeth": {
+   "0.0": 1.0,
+   "0.1": 1.1,
+   "0.3": 1.3,
+   "0.5": 1.5
+  },
+  "effective_n_660_teeth": {
+   "0.0": 660.0,
+   "0.1": 600.0,
+   "0.3": 507.6923076923077,
+   "0.5": 440.0
+  }
+ },
+ "sample_size_cstat_0.67": {
+  "cstat": 0.67,
+  "prevalence": 0.07727272727272727,
+  "r2cs_from_cstat": 0.026190449927120496,
+  "icc_identified": 0.1302469533819073,
+  "design_effect_identified": 1.1302469533819073,
+  "effective_n_identified": 583.9431798733527,
+  "min_n_clustered_parameters_15": 5742,
+  "min_n_clustered_parameters_4": 1532,
+  "parameters_15": {
+   "prevalence": 0.07727272727272727,
+   "parameters": 15,
+   "r2cs": 0.026190449927120496,
+   "max_r2cs": 0.41964466916877396,
+   "sizes": {
+    "criterion1_shrinkage": 5080,
+    "criterion2_optimism": 698,
+    "criterion3_intercept": 110
+   },
+   "min_n": 5080,
+   "min_events": 393,
+   "events_per_parameter": 26.16969696969697
+  },
+  "parameters_4": {
+   "prevalence": 0.07727272727272727,
+   "parameters": 4,
+   "r2cs": 0.026190449927120496,
+   "max_r2cs": 0.41964466916877396,
+   "sizes": {
+    "criterion1_shrinkage": 1355,
+    "criterion2_optimism": 187,
+    "criterion3_intercept": 110
+   },
+   "min_n": 1355,
+   "min_events": 105,
+   "events_per_parameter": 26.176136363636363
+  },
+  "events_per_candidate_parameter": 3.4,
+  "expected_shrinkage_at_n660": {
+   "15": 0.5415323133713273,
+   "4": 0.8145546372759815
+  },
+  "design_effect_two_teeth": {
+   "0.0": 1.0,
+   "0.1": 1.1,
+   "0.3": 1.3,
+   "0.5": 1.5
+  },
+  "effective_n_660_teeth": {
+   "0.0": 660.0,
+   "0.1": 600.0,
+   "0.3": 507.6923076923077,
+   "0.5": 440.0
+  }
+ }
+}

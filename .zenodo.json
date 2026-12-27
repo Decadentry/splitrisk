@@ -1,0 +1,13 @@
+{
+  "title": "splitrisk: checks for caries risk models built on split-mouth trials",
+  "upload_type": "software",
+  "description": "Python library and open analyses for caries risk models developed on split-mouth trials (one tooth sealed, the contralateral tooth given fluoride varnish), where the caries-control method is randomised within the mouth and is also a predictor. Rebuilds a published nomogram from its odds ratios and worked example, gives paired risks and the absolute benefit of sealing per tooth profile, decision analysis (net benefit) for choosing a sealant, c-for-benefit and benefit calibration using the natural within-child pairs, child-level bootstrap and cluster-robust inference, Riley et al. minimum sample size, the paired 2x2 table implied by reported counts, and synthetic trials calibrated to the published summaries of Stangvaltaite-Mouhat et al., BMC Oral Health 2026. No patient data. Research and education use only; not a medical device.",
+  "creators": [
+    {"name": "Boustani Hezarani, Hossein", "affiliation": "Decadentry", "orcid": "0009-0007-8481-0498"}
+  ],
+  "keywords": ["split-mouth", "dental caries", "fissure sealants", "fluoride varnish", "nomogram", "prediction models", "treatment benefit", "decision curve analysis", "sample size"],
+  "license": "MIT",
+  "related_identifiers": [
+    {"identifier": "10.1186/s12903-026-09819-w", "relation": "references", "resource_type": "publication-article"}
+  ]
+}
